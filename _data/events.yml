@@ -1,23 +1,25 @@
-- date_en: "Nov. 26-27, 2026"
-  date_fr: "26-27 nov. 2026"
-  location: "Genève"
-  url: "https://www.unige.ch/theologie/irse/actualites/les-deux-sources-de-la-morale-et-de-la-religion-actualites-et-interpretations-26-2711"
-  label_en: "Symposium 'The Two Sources of Morality and Religion: Relevance Today and Interpretation' "
-  label_fr: "Colloque 'Les Deux Sources de la morale et de la religion: actualité et interprétation' "
-
-- date_en: "Nov. 30, 2026"
-  date_fr: "30 nov. 2026"
-  location: "Reims"
-  url: "https://www.infoculture-reims.fr/details.php?s_ev_id=33860&s_from=0&s_period=all&s_famille=10&s_date_debut=2026-09-18&s_date_fin=2030-01-01&s_nb_results=500"
-  label_fr: 'Présentation du livre Rien de caché à Reims (Espace culturel protestant)'
-  label_en: 'Book presentation in Reims (Espace culturel protestant)'
-
 - date_en: "Jan. 9, 2027"
   date_fr: "9 janv. 2027"
   location: "Strasbourg"
   url: "https://www.helloasso.com/associations/efa-67/evenements/journee-efa-voix-d-adoptes-le-01-2027"
   label_en: "EFA + Voix d'adoptés day"
-  label_fr: "Journée EFA + Voix d'adoptés"
+  label_fr: "Journée EFA 67 + Voix d'adoptés"
+
+  - date_en: "Janv. 28-29, 2027"
+  date_fr: "28-29 janv. 2027"
+  location: "Strasbourg"
+  url: "https://hisaar.unistra.fr/en/events/hermeneutique-detat-pouvoir-exegese-et-production-de-la-normativite-1/"
+  label_fr: 'La critique de l’État théologien comme motif de l’anti-libéralisme'
+  label_en: 'The Critique of the Theologian State as a Moto of Antiliberalism'
+
+  - date_en: "March 17, 2027"
+  date_fr: "17 mars 2027"
+  location: "Paris"
+  url: "https://efa75.org/activites/conf%C3%A9rence-anthony-feneuil/"
+  label_en: "Talk and Presentation of Rien de caché"
+  label_fr: "Conférence et présentation de Rien de caché"
+
+
 
 
 
